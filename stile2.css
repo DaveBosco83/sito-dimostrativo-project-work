@@ -1,0 +1,144 @@
+.titolo{
+    
+    color: #08094e;
+    padding-top: 1%;
+    padding-left: 40px;
+}
+ /* Immagini del carosello */
+.immagine .carousel-inner img {
+  max-width: 80%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+/* Controlli visibili e centrati */
+.carousel-control-prev,
+.carousel-control-next {
+  filter: invert(100%);
+}
+.carousel-item {
+  padding: 40px 0;
+}
+.immagineSlide {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;        /* altezza fissa per uniformità */
+  overflow: hidden;
+}
+
+.immagineSlide img {
+  width: 100%;
+  max-width: 500px;     /* larghezza massima uniforme */
+  height: 100%;
+  object-fit: cover;     /* ritaglia mantenendo proporzioni */
+  border-radius: 8px;    /* estetica coerente */
+}
+
+
+.priorita{ 
+  text-align: center;
+  margin-bottom: 5px; 
+}
+.priorita img{
+    height: 250px;
+    width:250px;
+    padding: 5px 0px;
+}
+.priorita div{
+    width: 250px;
+    border: 2px solid #0c9683;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-top: 3px;
+}
+.priorita button {
+  all: unset;
+  display: block;
+  width: 250px;
+  border: 2px solid #80eedf;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-top: 3px;
+  border: 3px solid #01220c; /* bordo più spesso e più scuro */
+  font-weight: bold;         /* opzionale: per evidenziare il titolo */
+  cursor: pointer;
+  background-color: #d8f0ec
+}
+
+.priorita button:hover {
+  background-color: #7bf0e0f6;
+}
+.priorita-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.link_priorita {              /*nei collegamenti per arrivare nel punto prestabilito. Senza non si vedrebbe il titolo*/
+  scroll-margin-top: 120px;}  
+
+.contenitore_priorita{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 26px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 5px;
+}
+.contenitore_obiettivi{
+ color: #08094e;
+    padding-top: 1%;
+    padding-left: 40px; 
+}
+.contenitore_obiettivi h3{
+  text-align: center;
+  font-weight: bold;
+}
+     /*per lo script della casella stakeholder*/
+.casella-animata {
+  width: 260px;
+  padding: 20px;
+  margin: 40px auto; /* centrato orizzontalmente */
+  background-color: #e0f7f4; /* sfondo personalizzato */
+  border: 3px solid #0c9683;
+  box-sizing: border-box;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+#testo-casella {
+  display: inline-block;
+  font-size: 1.5rem;      /* testo più grande */
+  font-weight: bold;      /* grassetto */
+  transition: opacity 0.3s ease;
+}
+
+    /*fine stakeholder*/
+                /*Scroll sulle tabelle rimpicciolendo lo schermo per rendere la pagina responsive*/
+/* Comportamento di base: normale su desktop */
+.row-scroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: visible;        /* nessuno scroll di default */
+}
+
+/* Solo su schermi piccoli attivo lo scroll */
+@media (max-width: 1301px) {
+  .row-scroll {
+    overflow-x: auto;      /* abilita lo scroll orizzontale */
+  }
+
+  .row-scroll > [class^="col-"] {
+    min-width: 200px;      /* larghezza minima leggibile per ogni colonna */
+  }
+}
+
+

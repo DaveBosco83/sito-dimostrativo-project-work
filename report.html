@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gruppo BF</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="script.js" defer></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>  
+    <link rel="stylesheet" href="stile.css">
+    <link rel="stylesheet" href="stile2.css">
+ 
+</head>
+<body>
+    <nav class="nav-custom">  <!--inizio navbar-->
+        <div class="logo">
+            <a href=#>
+                <img src="img/bf-spa-logo-white.svg" alt="HOME">
+            </a>   
+        </div>
+            <ul class="menu">
+                <li>
+                    <a href="index.html">Home</a>
+                </li> 
+                <li>
+                    <a href="#">Sostenibilità</a>
+                    <ul class="sottomenu">
+                        <li>
+                            <a href="#">Inizio</a>
+                            <a href="#piano">Piano 2023-2027</a>
+                            <a href="#SH">Stakeholder</a>
+                            <a href="#certificazioni">Certificazioni</a>
+                            <a href="#resp">La responsabilità ambientale</a>
+                            <a href="#report">Download report</a>
+                            <a href="#footer">Contatti</a>
+                        </li>
+                    </ul>
+                </li>                       
+            </ul>
+    </nav> <!--- fine navbar--->
+    <h1 class="titolo">L’APPROCCIO DEL GRUPPO ALLA SOSTENIBILITA’ </h1>
+    <main>
+            <!--inizio carosello-->
+        <div id="carosello" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <div class="testo-immagine">
+                        <div class="testo">
+                            <h2><br>Sosteninibilità economica in una logica di breve lungo periodo</h2>
+                        </div>
+                        <div class="immagineSlide">
+                            <img src="img/img12.jpg" class="d-block w-100" alt="immagine 1"> <!--class="d-block w-100 p"-->
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item active">
+                    <div class="testo-immagine">
+                        <div class="immagineSlide">
+                            <img src="img/img13.jpg" class="d-block w-100" alt="Immagine 2">
+                        </div>
+                        <div class="testo">
+                            <h2><br>Rispetto dell’ambiente e del paesaggio</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testo-immagine">
+                        <div class="testo">
+                            <h2>Gestione oculata delle risorse<br> a beneficio della collettività e delle generazioni future</h2>                           
+                        </div>
+                        <div class="immagineSlide">
+                            <img src="img/img29.jpg" class="d-block w-100" alt="Immagine 3">
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testo-immagine">
+                        <div class="immagineSlide">
+                            <img src="img/img15.jpg" class="d-block w-100" alt="Immagine 3">
+                        </div>
+                        <div class="testo">
+                            <h2><br>Gestione delle risorse umane</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                    <!-- Controlli -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carosello" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Precedente</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carosello" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Successiva</span>
+            </button>
+        </div>
+                 <!--fine carosello-->
+                 <!--inizio piano-->
+        <div class="link_priorita" id="piano">
+        <h1 class="titolo">Piano strategico di sostenibilità 2023-2027</h1> 
+        </div>
+        <h3 class="titolo">Le cinque priorità strategiche e le attività pianificate, correlate agli Obiettivi di Sviluppo Sostenibile 
+           (SDGs) definiti dall'Agenda 2030.</h3>
+        <h6 style="padding:0%; text-align:center;">&darr; Clicca sui bottoni &darr;</h6>
+        <section class="contenitore_priorita">
+            
+                <div class="priorita"> 
+                <a href="#sostenibilita" class="priorita-link">               
+                    <button>Sostenibilità ambientale</button>
+                </a>
+                    <img src="img/img16.jpeg">  
+                    <div>Formazione del personale</div>
+                    <div>Copertura fabbisogno da fonti rinnovabili</div>
+                    <div>Mappatura della catena</div>
+                    <div>Certificazioni ISO 14001</div>
+                    <div>Transizione all'agroecologica</div>            
+                </div>
+            
+           
+                <div class="priorita">
+                     <a href="#biodiversita" class="priorita-link">
+                        <button>Biodiversità</button>
+                    </a>
+                    <img src="img/img17.jpg" style="padding: 25px 0px;">
+                    <div>Strategia di biodiversità</div>
+                    <div>Mappatura della catena</div>
+                </div>
+            
+           
+                <div class="priorita">
+                     <a href="#tracciabilita" class="priorita-link">
+                    <button>Tracciabilità di filiera</button>
+                    </a>
+                    <img src="img/img18.jpeg"style="padding: 36px 0px;">
+                    <div>Codice di condotta fornitori</div>
+                    <div>Mappatura fornitori certificazioni</div>
+                    <div>Certificazioni</div>
+                </div>
+            
+            
+                <div class="priorita">
+                    <a href="#capitale" class="priorita-link">
+                    <button>Capitale umano</button>
+                    </a>
+                    <img src="img/img19.jpeg" style="padding: 40px 0px;">
+                    <div>Clima aziendale</div>
+                    <div>Coinvolgimento del personale</div>
+                    <div>Sistemi di protezione</div>
+                    <div>Programmi di valutazione</div>
+                    <div>Certificazioni ISO 45001</div>
+                </div>
+            
+            
+                <div class="priorita">
+                    <a href="#comunita" class="priorita-link">
+                    <button>Comunità e territorio</button>
+                    </a>
+                    <img src="img/img20.jpeg">
+                    <div>Sviluppo di progetti ad alto valore sociale</div>
+                </div>
+            
+        </section>
+        <section class="contenitore_obiettivi">
+            <div id="sostenibilita" class="link_priorita">
+                <h3>Sostenibilità ambientale</h3> 
+                <h4>Entro il 2027 il gruppo prevede di ottenere la <b>certificazione ISO 14001</b> per cinque delle principali società.</h4>
+                <h4>Nel 2023 sono state definite le seguenti attività:</h4>
+                <ul>
+                    <li><h5>Ridurre l'intensità della lavorazione del terreno</h5></li>
+                    <li><h5>Utilizzo di varietà di prodotti aridoresistenti</h5></li>
+                    <li><h5>Utilizzo di tecniche di irrigazione di precisione</h5></li>
+                    <li><h5>Utilizzo di prodotti organici o organici-minerali</h5></li>
+                </ul>
+            </div>
+            <div id="biodiversita" class="link_priorita">
+                <h3>Biodiversità</h3>
+                <h4>10% dei terreni destinati alla <b>biodiversità</b></h4>
+                <ul>
+                    <li><h5>820 ettari destinati alla coltivazione di erba medica</h5></li>
+                    <li><h5>400 ettari destinati alla coltivazione di mix foraggero</h5></li>
+                    <li><h5>Circa 10 ettari destinati alla coltivazione di piante mellifere</h5></li>
+                </ul>
+                <h4>Mappatura della catena di fornitura</h4>
+            </div>
+            <div id="tracciabilita" class="link_priorita">
+                <h3>Tracciabilità di filiera</h3>
+                <h4>Attività individuate per rafforzare la tracciabilità e la responsabilità della catena di fornitura:</h4>
+                <ul>
+                    <li><h5>Adozione del Codice di condotta da parte dei fornitori rilevanti</h5></li>
+                    <li><h5>Mappatura dei fornitori i termini di <b>certificazioni ISO 14001 e ISO 45001</b></h5></li>
+                    <li><h5>Mantenimento di certificazioni di qualità e sicurezza alimentare, etiche e di prodotto per le società del Gruppo</h5></li>
+                </ul>
+            </div>
+            <div id="capitale" class="link_priorita">
+                <h3>Capitale umano</h3>
+                <h4>Iniziative mirate a valorizzare le risorse umane:</h4>
+                <ul>
+                    <li><h5>Analisi del <b>clima aziendale</b> per gruppi omogenei entro il 2027</h5></li>
+                    <li><h5>Almeno due eventi annui di aggregazione e comunicazione per favorire l'integrazione tra il personale delle diverse società del Gruppo</h5></li>
+                    <li><h5><b>Sistemi di protezione</b> supportati da una campagna di comunicazione sulla <i>procedura di whistleblowing</i></h5></li>
+                    <li><h5>Implementazione di un <b>programma di valutazione</b> della performance esteso a tutti i responsabili di funzione</h5></li>
+                </ul>
+            </div>
+            <div id="comunita" class="link_priorita">
+                <h3>Comunità e territorio</h3>
+                <h4>Tra il 2023 e il 2027 il Gruppo si impegna a realizzare ogni due almeno un paio di <b>progetti ad alto valore sociale</b></h4>
+                <h4>Nel corso del 2023 sono state avviate due iniziative significative:</h4>
+                <ul>
+                    <li><h5>Progetto di Video Mapping per il Palazzo dei Diamanti della città di Ferrara</h5></li>
+                    <li><h5>Progetto di continuità tra le scuole primarie e secondarie, svoltosi presso l’auditorium del Gruppo BF a Jolanda di Savoia</h5></li>
+                </ul>
+            </div>
+        </section>
+                <!--fine piano-->
+                <!--inizio stakeholder-->
+        <div class="link_priorita" id="SH">
+            <h1 class="titolo">Il coinvolgimento degli stakeholder</h1>
+        </div>
+       <div class="casella-animata" onclick="cambiaTesto()">
+            <span id="testo-casella">Clicca qui</span>
+        </div>
+        <section class="contenitore_obiettivi">
+            <h4>Il Gruppo si interfaccia con ciascuna categoria di stakeholder tramite diverse modalità di coinvolgimento e ascolto, 
+                in accordo con i principi di trasparenza e collaborazione.  <br>
+                Obiettivo del Gruppo BF è quello di consolidare nel tempo un rapporto fiduciario con tutti gli stakeholder come 
+                base per la costruzione di rapporti da cui ciascun partecipante possa trarre mutuo beneficio.  </h4>
+        </section>
+                <!--fine stakeholder-->
+                <!--tabella bootstrap-->
+        <section class="container my-5 link_priorita" id="certificazioni">
+            <h2 class="text-center mb-4" style="color: #08094e">Certificazioni del Gruppo BF e delle sue controllate</h2>
+            <div class="row">
+    
+    <!-- Colonna 1 -->
+                <div class="col-md-4">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Certificazione ISO 9001:2015</li>
+                    <li class="list-group-item">Certificazione FSSC 22000</li>
+                    <li class="list-group-item">Certificazione ISO 50001:2018</li>
+                    <li class="list-group-item">Certificazione BRC (Global Standard for Food Safety) Food</li>
+                    <li class="list-group-item">Certificazione produzione e preparazione prodotti da agricoltura biologica</li>
+                    <li class="list-group-item">Certificazione DTP30 - NON OGM</li>
+                    <li class="list-group-item">Certificazione GGFA (Farm Sustainability Assessment)</li>
+                    <li class="list-group-item">Certificazione Kosher</li>
+                </ul>
+                </div>
+
+    <!-- Colonna 2 -->
+                <div class="col-md-4">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Certificazione ISO 22005:2008</li>
+                    <li class="list-group-item">Certificazione UNI 14001:2015</li>
+                    <li class="list-group-item">Certificazione IFS (International Food Standard)</li>                
+                    <li class="list-group-item">Certificazione KAT - feed17 (Association for Controlled Alternative Animal Husbandry e.V.)</li>
+                    <li class="list-group-item">Certificazione BIO-SUISSE</li>
+                    <li class="list-group-item">Certificazione DTP042</li>
+                    <li class="list-group-item">Certificazione DTP112 </li>
+                    <li class="list-group-item">Certificazione Global GAP (Good Agricultural Practice)</li>
+                </ul>
+                </div>
+
+                <!-- Colonna 3 -->
+                <div class="col-md-4">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Certificazione Halal</li>
+                    <li class="list-group-item">Certificazione Veganok</li>
+                    <li class="list-group-item">Certificazione IGP “Delta del Po”</li>
+                    <li class="list-group-item">Certificazione EPD (Environmental Product Declaration) </li>
+                    <li class="list-group-item">Certificazione Buone pratiche di produzione GMP+</li>
+                    <li class="list-group-item">Certificazione DM 14 Novembre 2019</li>
+                    <li class="list-group-item">Certificazione ISCC EU ISCC (Acronimo di International Sustainability & Carbon Certification)</li>
+                </ul>
+                </div>
+
+            </div>
+        </section>
+    <!--fine tabella bootstrap-->
+    <section class="testo-immagine">
+            <div class="testo">
+                 <h2>Benessere animale</h2>
+                 <ul>
+                    <li>Disponibilità di cibo e acqua</li>
+                    <li>Libertà di movimento</li>
+                    <li>L'assenza di dolore</li>
+                    <li>La possibilità di esprimere comportamenti naturali</li>
+                    <li>L'assenza di paura</li>
+                 </ul>    
+            </div>
+            <div class="immagine">
+                <img src="img/img22.jpeg">
+            </div>
+        </section>
+        <section class="testo-immagine">
+            <div class="immagine">
+                <img src="img/img23.jpeg">
+            </div>
+            <div class="testo">
+                <h2>Relazione con il cliente</h2>
+                <ul>
+                    <li>Distributori di materie prime agricole, fornitori di operatori del settore alimentare come ristoranti e dettaglianti</li>
+                    <li>Macellatori e trasformatori di carne bovina, che alimentano le grandi catene del food</li>
+                    <li>La GDO, sia di prodotti a marchio proprio (Le Stagioni d’Italia), sia di Private Label</li>
+                    <li>Operatori agricoli nazionali, cui vengono offerti prodotti e servizi avanzati di agricoltura</li>
+                    <li>Il consumatore finale che acquista direttamente i prodotti sulla piattaforma e-commerce o nelle botteghe di Jolanda di Savoia e di Cortona</li>
+                 </ul> 
+                
+            </div>
+        </section>
+        <div class="link_priorita" id="resp">
+        <h1 class="titolo">La responsabilità ambientale</h1> 
+        </div>
+        <h5 class="titolo" style="padding: 0px 116px;">GRI 302-1 Consumi energetici (GJ)</h5>
+                        <!--prima tabella-->
+        <section class="container mt-2 mb-1 link_priorita">
+            <div class="row row-scroll">
+                <div class="col-md-7">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">Consumi energetici</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Totale consumo energetico</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Di cui da fonti non rinnovabili</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Di cui da fonti rinnovabili</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Di cui da fonti rinnovabili</li>
+                    </ul>       
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">UdM</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">GJ</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">GJ</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">GJ</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">%</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2023</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">467.564</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">454.878</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">12.685</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2,7%</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2022</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">168.705</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">157.743</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">10.962</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">6,5%</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2021</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">50.645</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">48.001</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2.645</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">5,2%</li>
+                    </ul>        
+                </div>
+            </div>
+        </section>
+        <h5 class="titolo">Nel corso del 2023, il Gruppo BF ha registrato un consumo energetico di 467.564 GJ, 
+                                                        segnando un incremento 
+                                                        del 177% rispetto all'anno precedente. Questo aumento è attribuibile,
+                                                        in parte, all'inclusione dei dati relativi al Consorzio Nordest, a BIA,
+                                                        al Pastificio Fabianelli e a Zoo Assets nel monitoraggio dei consumi.</h5>
+                        <!--seconda tabella-->
+        <br>
+        <h5 class="titolo" style="padding: 0px 116px;">GRI 305-1&2 Emissioni</h5>
+
+        <section class="container mt-2 mb-1 link_priorita">
+            <div class="row row-scroll">
+                <div class="col-md-7">
+                    <ul class="list-group list-group-flush">                  
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">&nbsp;</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Emissioni dirette(Scope 1)</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Consumo totale per carburante macchine agricole</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Consumo totale per usi produttivi e di riscaldamento </li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Totale Scope 1</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Emissioni indirette (Scope 2) </li>
+                        <li class="list-group-item"style= color: #08094e;">Location Based (energia elettrica consumata) </li>
+                        <li class="list-group-item"style= color: #08094e;">Market Based (energia elettrica acquistata) </li>
+                    </ul>       
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">UdM</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">tCO2eq</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">tCO2eq</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">tCO2eq</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="color: #08094e;">tCO2eq</li>
+                        <li class="list-group-item"style="color: #08094e;">tCO2eq</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                       
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2023</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2.579</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">16.235</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">18.814</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="color: #08094e;">11.115</li>
+                        <li class="list-group-item"style="color: #08094e;">18.553</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2022</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2.738</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2.564</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">5.303</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="color: #08094e;">6.119</li>
+                        <li class="list-group-item"style="color: #08094e;">9.643</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                       
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2021</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2.209</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">365</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">2.574</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">&nbsp;</li>
+                        <li class="list-group-item"style="color: #08094e;">829</li>
+                        <li class="list-group-item"style="color: #08094e;">1.464</li>
+                    </ul>        
+                </div>
+            </div>
+        </section>
+        <h5 class="titolo">L'aumento delle emissioni dovuto all'inclusione nel perimetro del Consorzio Nordest, BIA, Pastificio Fabianelli e 
+                            Zoo Assets è evidente anche nell'intensità delle emissioni, calcolata rapportando il totale delle emissioni (Scope 1 
+                            e Scope 2) al fatturato annuale.</h5>
+            <br>
+                <!--inizio terza tabella-->
+    <h5 class="titolo" style="padding: 0px 116px;">GRI 303-3 Prelievo idrico (Megalitri) per fonte</h5>
+
+        <section class="container mt-2 mb-1 link_priorita">
+            <div class="row row-scroll">
+                <div class="col-md-9">
+                    <ul class="list-group list-group-flush">                  
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">Prelievo idrico (megalitri)</li>
+                        <li class="list-group-item"style="color: #08094e;">Acqua di superficie (corsi d'acqua)</li>
+                        <li class="list-group-item"style="color: #08094e;">Acqua da falda (pozzo)</li>
+                        <li class="list-group-item"style="color: #08094e;">Acqua di terze parti (acquedotto)</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">Totale</li>
+                    </ul>       
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                       
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2023</li>
+                        <li class="list-group-item"style="color: #08094e;">17.986,8</li>
+                        <li class="list-group-item"style="color: #08094e;">43,5</li>
+                        <li class="list-group-item"style="color: #08094e;">156,0</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">18.186,4</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2022</li>
+                        <li class="list-group-item"style="color: #08094e;">14.481,8</li>
+                        <li class="list-group-item"style="color: #08094e;">47,3</li>
+                        <li class="list-group-item"style="color: #08094e;">1.332,4</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">15.861,5</li>
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                       
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2021</li>
+                        <li class="list-group-item"style="color: #08094e;">22.009,8</li>
+                        <li class="list-group-item"style="color: #08094e;">-</li>
+                        <li class="list-group-item"style="color: #08094e;">16,3</li>
+                        <li class="list-group-item"style="font-weight: bold; color: #08094e;">22.026,1</li>
+                    </ul>        
+                </div>
+            </div>
+        </section>
+        <h5 class="titolo">A differenza dei dati 
+                            rendicontati per l’esercizio precedente, i consumi del 2023 includono il ramo d’azienda di Consorzio Nordest, BIA, 
+                            Zoo Asset e Pastificio Fabianelli, i quali erano stati inclusi nel perimetro di consolidamento nell’ultima parte 
+                            dell’esercizio precedente. </h5>
+            <br>  
+            <!--inizio quarta tabella--> 
+     <h5 class="titolo" style="padding: 0px 116px;">GRI 306-3 - Rifiuti prodotti in tonnellate</h5>
+
+        <section class="container mt-2 mb-1 link_priorita">
+            <div class="row row-scroll">
+                <div class="col-md-9">
+                    <ul class="list-group list-group-flush">                  
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">Rifiuti non pericolosi prodotti</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">Totale</li>
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">Rifiuti pericolosi prodotti</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">Totale</li>
+                    
+                    </ul>       
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                       
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2023</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">1.222,0</li>
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2023</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">76,5</li>
+                      
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                        
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2022</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">2.504,8</li>
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2022</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">54,9</li>
+                      
+                    </ul>        
+                </div>
+                <div class="col-md-1">
+                    <ul class="list-group list-group-flush">
+                       
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2021</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">4.9888,3</li>
+                        <li class="list-group-item"style="background-color: #075f92; color: white;">2021</li>
+                        <li class="list-group-item"style="color: #08094e;font-weight: bold;">16,2</li>
+                      
+                    </ul>        
+                </div>
+            </div>
+        </section>
+        <h5 class="titolo">Nel corso nel 2023 vi è stata una 
+                            diminuzione del quantitativo di rifiuti prodotti principalmente dovuti alla quasi assenza di rifiuti misti 
+                            dall'attivà di costruzioni e demolizioni.   </h5>
+            <br>  
+    
+
+<section id="report" id="report" class="container my-5 link_priorita">
+  <h2 class="text-center mb-4">Report di Sostenibilità - Gruppo BF</h2>
+
+  <p class="text-center">
+    Scarica i report ufficiali di sostenibilità del Gruppo BF S.p.a., disponibili in formato PDF.
+  </p>
+
+  <div class="row justify-content-center">   
+    <div class="col-sm-10 col-md-8 col-lg-6">
+      <ul class="list-group">  
+        <!-- Report 2024 -->
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2024</span>
+          </div>
+          <a href="ReportSostenibilita/report2024.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+
+        <!-- Report 2023 -->
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2023</span>
+          </div>
+          <a href="https://www.bfspa.it/files/00232/9.gruppobfdnf2023.30.04.24v.definitiva.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+
+        <!-- Report 2022 -->
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2022</span>
+          </div>
+          <a href="https://www.bfspa.it/files/00232/bfdnf2022.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+        <!-- Report 2021 -->
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2021</span>
+          </div>
+          <a href="https://www.bfspa.it/files/00232/bilanciosostenibilita2021.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+        <!-- Report 2020 -->
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="img/imgPDF.png">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2020</span>
+          </div>
+          <a href="https://www.bfspa.it/files/00232/bilanciosostenibilita2020.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+        <!-- Report 2019 -->
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2019</span>
+          </div>
+          <a href="https://www.bfspa.it/files/00232/bilanciodisostenibilit2019.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+        <!-- Report 2018 -->
+         <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="img/imgPDF.png" alt="PDF icon" width="24" height="24" class="me-2">
+            <span>Report di Sostenibilità 2018</span>
+          </div>
+          <a href="https://www.bfspa.it/files/00232/bfbilanciosostenibilit2018definitivo.pdf" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener">
+            Scarica
+          </a>
+        </li>
+      </ul>   
+    </div>
+  </div>
+</section>
+
+</section>
+
+
+    
+    </main>
+
+                  <!--inizio footer-->
+    <footer class="footer" id="footer">
+         <section class="testo-immagine">
+        <div class="contatti">
+            <b><h2>Dove siamo</h2></b>
+                Via Cavicchini, 2<br>
+                Jolanda di Savoia (FE)<br>
+        </div>
+        <div class="contatti">            
+            <b><h2>Contatti</h2></b>
+                info@*****.com<br>
+                +39 **** ******           
+        </div>
+        <div class="contatti">
+            <b><h2>Seguici</h2></b>
+            <a href="https://www.youtube.com/@BF_Spa" target="_blank">
+                <i class="fab fa-youtube"></i>YouTube
+            </a><br>
+            <a href="https://www.linkedin.com/company/bf-s-p-a/" target="_blank">
+                <i class="fab fa-linkedin"></i>Linkedin
+            </a>
+        </div>
+        </section>
+    </footer>
+                <!--fine footer-->
+                <!--freccia scroll-->
+    <a href="#" id="btn-up" title="Torna su">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+                <!--fine freccia scroll-->
+               
+
+</body>
